@@ -1,0 +1,67 @@
+{
+  "schema": "RSI-084/primary-reconciliation-v1",
+  "qualification": "RSI-084R73",
+  "scope": "Primary D: eight retained sixth-stage partitions, zero new enumeration credit",
+  "source_sha256": "065889e5717b6336fd1d0fe90ef52f29cfac247a396e444a9d90c16fcf3b3811",
+  "dependency_sha256": "33f7976a8554d5bf8c27162f2769c8c87638f885408b53e499437d9b5b46f865",
+  "verification_gates": {
+    "original_raw_sha256": "8/8",
+    "historical_predecessor_sha256": "8/8",
+    "source_sha256": "8/8",
+    "sextuple_array_reparse": "8/8",
+    "historical_prefix_array_reparse": "8/8",
+    "active_class_reconstruction": "8/8"
+  },
+  "reflection_pairs": {
+    "DA-DB": {
+      "exact": false,
+      "different_class_indices": 34
+    },
+    "DC-DE": {
+      "exact": true,
+      "different_class_indices": 0
+    },
+    "DR-DS": {
+      "exact": true,
+      "different_class_indices": 0
+    },
+    "DW-DX": {
+      "exact": true,
+      "different_class_indices": 0
+    }
+  },
+  "reconciled_totals": {
+    "sextuple_histories": 80168896,
+    "newly_applicable_mutations": 30426000,
+    "natural_reconvergences": 1537840,
+    "invalid_terminals": 33723616,
+    "downstream_operations": 82943424,
+    "divergent_operations": 82030480,
+    "historical_prefix_sextuples": 9341280,
+    "candidate_applicability_checks": 1155982176
+  },
+  "classification": {
+    "D_unique_classes": 543,
+    "global_retained_unique_classes": 543,
+    "new_classes": 0,
+    "lost_classes": 0,
+    "complete_observed_union_containment": true
+  },
+  "census": {
+    "qualified_partitions": 64,
+    "total_partitions": 72,
+    "cumulative_sextuple_histories": 827130120,
+    "cumulative_candidate_checks": 11288297616,
+    "new_enumeration_credit": 0
+  },
+  "integrity": {
+    "full_local_certificate_sha256": "d277e93ad36e45a42e2bc21f4efe2f64bb41f4255f5fd6397c58006d966d1ff7",
+    "DA_regenerated_local_certificate_sha256": "52de2254ca976426767c6193d0e30198115454415a1afca3fb18f6f359a67ef3"
+  },
+  "limitations": [
+    "DA local file reconstructed by reexecution of original source; historical hash checked",
+    "Full class array inventory remains in local certificate",
+    "Full historical cumulative census not reexecuted",
+    "Live GitHub Pages delivery and independent custody not confirmed"
+  ]
+}
