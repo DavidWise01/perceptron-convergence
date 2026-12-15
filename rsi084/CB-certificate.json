@@ -1,0 +1,37 @@
+{
+  "schema": "RSI-084/bounded-witness-v1",
+  "qualification": "RSI-084R57",
+  "partition": "CB",
+  "date": "2026-12-15",
+  "controls": 136080,
+  "observations": {
+    "sextuple_histories": 17575548,
+    "newly_applicable": 6328492,
+    "natural_reconvergences": 597552,
+    "invalid_terminals": 7061280,
+    "downstream_operations": 20504668,
+    "divergent_operations": 20075796,
+    "historical_prefix_sextuples": 2450128,
+    "active_classes": 412,
+    "new_class_count": 0,
+    "candidate_applicability_checks": 246787440
+  },
+  "integrity": {
+    "source_sha256": "065889e5717b6336fd1d0fe90ef52f29cfac247a396e444a9d90c16fcf3b3811",
+    "dependency_sha256": "33f7976a8554d5bf8c27162f2769c8c87638f885408b53e499437d9b5b46f865",
+    "raw_output_sha256": "2e5365ae1fa7f04c8cbc5c5bf9bd82d64430da207545bcbbc030dc3214939e65",
+    "predecessor_expected_sha256": "6659f2c7f6a242538876f24bfb55648417bcfb35d5ffc8ed661504385cca31fd",
+    "predecessor_reconstructed_sha256": "6659f2c7f6a242538876f24bfb55648417bcfb35d5ffc8ed661504385cca31fd",
+    "local_full_certificate_sha256": "84e9b9752b25981ea9d2542eaad672701f2fde0adbb409ed799f4c8c10144834",
+    "output_token_count": 783834
+  },
+  "retained_census": {
+    "qualified_partitions": 50,
+    "total_partitions": 72,
+    "cumulative_sextuple_histories": 644709356,
+    "cumulative_checks": 8748076080,
+    "remaining_checks": 4421086128,
+    "retained_class_union": 543
+  },
+  "verification_boundary": "Local original model executed; full classifications and raw text retained locally. Prior cumulative census not freshly reexecuted. GitHub Pages and external custody unverified."
+}
