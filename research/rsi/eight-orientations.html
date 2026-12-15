@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>RSI · Eight orientations</title><style>body{background:#f5f1e7;color:#172525;font:18px system-ui;max-width:800px;margin:3rem auto;padding:1rem}pre{background:#172525;color:#83e4cb;padding:2rem}</style><h1>RSI · Eight orientations of self</h1><p>Independent coordinate sign flips generate Z₂³. Norm and origin are preserved. Orbit size is 2 to the power of the number of nonzero coordinates.</p><pre>      011-------111
+      /|        /|
+    001-------101 |
+     | |   0   | |
+     | 010-----|-110
+     |/        |/
+    000-------100</pre><p>Executed local census: 157437 assertions passed. Orbit-size distribution over 9261 states: size 8: 8000; size 4: 1200; size 2: 60; size 1: 1.</p><pre>from itertools import product
+for v in product(range(-10,11),repeat=3):
+    o=set()
+    for s in product((-1,1),repeat=3):
+        w=tuple(a*b for a,b in zip(v,s))
+        o.add(w)
+        assert sum(a*a for a in w)==sum(a*a for a in v)
+        assert tuple(a*b for a,b in zip(w,s))==v
+    assert len(o)==2**sum(a!=0 for a in v)</pre><p>Self and shadow are geometric metaphors. Independent custody and external finality HOLD.</p></html>
