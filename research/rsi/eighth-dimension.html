@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>RSI · Eighth dimension</title><style>body{background:#f5f1e7;color:#172525;font:18px system-ui;max-width:800px;margin:3rem auto;padding:1rem}pre{background:#172525;color:#83e4cb;padding:2rem}</style><h1>RSI · Eighth dimension</h1><p>Executed local census: 53448 assertions passed; 12870 canonical identities; 41 orbit sizes; formula-weighted population 6975757441. Group order 10321920. Permutations and signs checked separately, not their full Cartesian product.</p><pre>SELF    +1 +2 | +3 +4 | +5 +6 | +7 +8
+                     0
+SHADOW  -1 -2 | -3 -4 | -5 -6 | -7 -8</pre><pre>from itertools import combinations_with_replacement,permutations,product
+from collections import Counter
+from math import factorial,prod
+c=Counter(); checks=0
+for v in combinations_with_replacement(range(9),8):
+    m=Counter(v)
+    o=factorial(8)*2**(8-m[0])//prod(factorial(k) for k in m.values())
+    assert 10321920%o==0
+    checks+=1
+    c[o]+=1
+assert sum(c.values())==12870
+assert sum(k*n for k,n in c.items())==17**8
+checks+=2
+for p in permutations(range(1,9)):
+    assert sum(x*x for x in p)==204
+    checks+=1
+for s in product((-1,1),repeat=8):
+    assert sum((a*b)**2 for a,b in zip(range(1,9),s))==204
+    checks+=1
+print(checks,sum(c.values()),sum(k*n for k,n in c.items()),len(c),c[10321920])</pre><p>Observed output: 53448 12870 6975757441 41 1. Prior execution claims are not independently verified by Git readback. External finality HOLD.</p></html>
