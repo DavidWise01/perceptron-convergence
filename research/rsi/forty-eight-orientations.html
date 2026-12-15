@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>RSI · 48 orientations</title><style>body{background:#f5f1e7;color:#172525;font:18px system-ui;max-width:800px;margin:3rem auto;padding:1rem}pre{background:#172525;color:#83e4cb;padding:2rem}</style><h1>RSI · Forty-eight orientations</h1><p>Signed permutations generate O_h, order 48. Norm and sorted absolute coordinates are invariant.</p><pre>        { i }
+       +-----+
+      /  0  /|
+     +-----+ |
+     |     | +
+     +-----+/
+      [[ id ]]
+     (( sid ))</pre><p>Actual local census: 898317 assertions passed. Orbit size: 48:5760; 24:3240; 12:120; 8:80; 6:60; 1:1.</p><pre>from itertools import permutations,product
+from collections import Counter
+ops=list(product(permutations(range(3)),product((-1,1),repeat=3)))
+c=Counter()
+for v in product(range(-10,11),repeat=3):
+    o=set()
+    for p,s in ops:
+        w=tuple(s[i]*v[p[i]] for i in range(3))
+        o.add(w)
+        assert sum(x*x for x in w)==sum(x*x for x in v)
+        assert sorted(map(abs,w))==sorted(map(abs,v))
+    assert len(o)&lt;=48 and 48%len(o)==0
+    c[len(o)]+=1
+print(c)</pre><p>Geometric metaphor only. External finality HOLD.</p></html>
