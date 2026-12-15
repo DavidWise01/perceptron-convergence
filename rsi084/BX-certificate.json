@@ -1,0 +1,37 @@
+{
+  "schema": "RSI-084/bounded-witness-v1",
+  "qualification": "RSI-084R54",
+  "partition": "BX",
+  "observation_date": "2026-12-15",
+  "controls": 136080,
+  "totals": {
+    "sextuple_histories": 15109896,
+    "newly_applicable": 5722512,
+    "natural_reconvergences": 362000,
+    "invalid_terminals": 6034960,
+    "downstream_operations": 16136200,
+    "divergent_operations": 15928032,
+    "prefix_sextuples": 1900664,
+    "active_classes": 509,
+    "new_distinct_classes": 0,
+    "candidate_applicability_checks": 206317440
+  },
+  "parity": {
+    "BW_numeric_tokens_identical": 783833,
+    "BX_tokens": 783834,
+    "source_sha256": "065889e5717b6336fd1d0fe90ef52f29cfac247a396e444a9d90c16fcf3b3811",
+    "dependency_sha256": "33f7976a8554d5bf8c27162f2769c8c87638f885408b53e499437d9b5b46f865",
+    "BX_raw_sha256": "98d06f3e1c30b1b15b4899c9b97f22e3e9e8ee82b66a260b4cc23b64087463da",
+    "predecessor_expected_and_reconstructed_sha256": "06d109b9a1e405d26f21c6cee31914744140b1f5eb288391c53d161ae5ccb4f2",
+    "full_local_certificate_sha256": "3ad079e3653fcd38de163cd4ed1aa8ebf083d7427a7c2927d11deeab17fe15dc"
+  },
+  "retained_census": {
+    "qualified_partitions": 48,
+    "total_partitions": 72,
+    "cumulative_sextuple_histories": 609578880,
+    "cumulative_candidate_checks": 8251450848,
+    "retained_class_union": 543,
+    "cumulative_reexecution": false
+  },
+  "limit": "Local qualified synthetic tests; independent custody, full primary-B reconciliation and hosted Pages deployment are not implied by commit."
+}
