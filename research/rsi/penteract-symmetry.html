@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>RSI · Penteract symmetry</title><style>body{background:#f5f1e7;color:#172525;font:18px system-ui;max-width:800px;margin:3rem auto;padding:1rem}pre{background:#172525;color:#83e4cb;padding:2rem}</style><h1>RSI · Fifth dimension</h1><p>3840 signed permutations. Executed canonical census: 252 representatives, 967680 transformations, 1935612 assertions passed. Orbit populations cover 161051 lattice states.</p><pre>from itertools import product,permutations,combinations_with_replacement
+from collections import Counter
+from math import factorial,prod
+ops=list(product(permutations(range(5)),product((-1,1),repeat=5)))
+c=Counter()
+for v in combinations_with_replacement(range(6),5):
+    o=set()
+    for p,s in ops:
+        w=tuple(v[p[i]]*s[i] for i in range(5))
+        o.add(w)
+        assert sorted(map(abs,w))==list(v)
+        assert sum(x*x for x in w)==sum(x*x for x in v)
+    m=Counter(v)
+    assert len(o)==factorial(5)*2**(5-m[0])//prod(factorial(n) for n in m.values())
+    c[len(o)]+=1
+print(c)</pre><pre> { i } SELF
+   +-----+     +-----+
+   |  +--|-----|--+  |
+   |  |  |  0  |  |  |
+   +--|--+     +--|--+
+      +-----------+
+ [[ id ]] (( sid )) SHADOW</pre><p>Orbit-size:class-count = 1:1,10:5,32:5,40:5,80:20,160:20,240:20,320:40,480:20,640:30,960:60,1920:25,3840:1. Canonical representatives only; not exhaustive execution from every lattice state. Prior pages' execution claims are not verified by Git readback. External finality HOLD.</p></html>
