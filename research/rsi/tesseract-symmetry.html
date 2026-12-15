@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>RSI · Tesseract symmetry</title><style>body{background:#f5f1e7;color:#172525;font:18px system-ui;max-width:800px;margin:3rem auto;padding:1rem}pre{background:#172525;color:#83e4cb;padding:2rem}</style><h1>RSI · Tesseract symmetry</h1><p>B4 has 384 signed permutations. Fourth coordinate is geometric, not physical time.</p><pre>     +-----------+
+     |  +-----+  |
+     |  |  0  |  |
+     |  +-----+  |
+     +-----------+</pre><p>Executed local census: 1,846,369 assertions passed; 2,401 states, 35 orbits. Distribution (orbit size: population): 1:1, 8:24, 16:48, 24:72, 32:96, 48:144, 64:384, 96:864, 192:768. No size 384 orbit on this lattice because only three positive magnitudes are available.</p><pre>from itertools import product, permutations
+from collections import Counter
+ops=list(product(permutations(range(4)),product((-1,1),repeat=4)))
+c=Counter()
+for v in product(range(-3,4),repeat=4):
+    o=set()
+    for p,s in ops:
+        w=tuple(s[i]*v[p[i]] for i in range(4))
+        o.add(w)
+        assert sum(x*x for x in w)==sum(x*x for x in v)
+        assert sorted(map(abs,w))==sorted(map(abs,v))
+    assert 384%len(o)==0
+    c[len(o)]+=1
+print(c)</pre><p>Earlier RSI pages' execution claims are not independently established by their Git readbacks. This census was executed. External finality HOLD.</p></html>
