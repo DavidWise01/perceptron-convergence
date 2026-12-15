@@ -1,0 +1,100 @@
+{
+  "schema": "RSI-084/r55-reconciliation-v1",
+  "qualification": "RSI-084R55",
+  "scope": "eight retained primary-B sixth-stage certificates; no new enumeration",
+  "source_sha256": "065889e5717b6336fd1d0fe90ef52f29cfac247a396e444a9d90c16fcf3b3811",
+  "dependency_sha256": "33f7976a8554d5bf8c27162f2769c8c87638f885408b53e499437d9b5b46f865",
+  "checks": {
+    "raw_sha256": "8/8",
+    "predecessor_sha256": "8/8",
+    "source_sha256": "8/8",
+    "sextuple_arrays": "8/8",
+    "prefix_arrays": "8/8"
+  },
+  "partitions": [
+    [
+      "BA",
+      7111592,
+      531,
+      "566a36036b93fdea0cc39121dd3f40f988690fabe6ead67fe0cbb069a4b4ceca"
+    ],
+    [
+      "BC",
+      11741248,
+      480,
+      "c7879173e0522bfdb03f30fd61256d1e2f4653daa2309e381093737b931eab81"
+    ],
+    [
+      "BD",
+      7789736,
+      497,
+      "219b8e187d620993fb8255afd9715d464440e8420fcca7683aeaa337f62a8073"
+    ],
+    [
+      "BE",
+      11741248,
+      480,
+      "c7db68f4d738279741273d682c714b8085f9178d530fb82ddaf57d86e2964e7b"
+    ],
+    [
+      "BR",
+      5782640,
+      218,
+      "4acb2033af2aea24417674acc94a3e5b7c54601584d7d5027e1ddeeef9058606"
+    ],
+    [
+      "BS",
+      5782640,
+      218,
+      "1dfd4cd9dab9ad6fb71f4b7c597080016c7994419855a90a2e3b8b40dc3d2f98"
+    ],
+    [
+      "BW",
+      15109896,
+      509,
+      "dae433cc8ec148b048505f51df3dfdaa029b40d5b1c494f0085a9b4d0f330a75"
+    ],
+    [
+      "BX",
+      15109896,
+      509,
+      "98d06f3e1c30b1b15b4899c9b97f22e3e9e8ee82b66a260b4cc23b64087463da"
+    ]
+  ],
+  "partitions_columns": [
+    "partition",
+    "sextuple_histories",
+    "active_class_count",
+    "raw_output_sha256"
+  ],
+  "reflections": {
+    "BA-BD": {
+      "exact": false,
+      "class_symmetric_difference": 34
+    },
+    "BC-BE": {
+      "exact": true,
+      "class_symmetric_difference": 0
+    },
+    "BR-BS": {
+      "exact": true,
+      "class_symmetric_difference": 0
+    },
+    "BW-BX": {
+      "exact": true,
+      "class_symmetric_difference": 0
+    }
+  },
+  "reconciliation": {
+    "sextuple_histories": 80168896,
+    "applicability_checks": 1155982176,
+    "prefix_sextuples": 9341280,
+    "active_class_union": 543,
+    "new_class_indices": 0,
+    "cumulative_class_union": 543,
+    "qualified_partitions": 48,
+    "no_new_enumeration_credit": true
+  },
+  "full_local_reconciliation_sha256": "868256e17d8c8067c15ecc57338a5c8561061e41ffbf87a1e491526d153240c3",
+  "boundary": "Synthetic bounded tests. Full local certificate includes 543 indices; compact publication is a digest-linked summary. Live Pages and external custody must be independently validated."
+}
