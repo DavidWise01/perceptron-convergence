@@ -1,0 +1,37 @@
+{
+  "schema": "RSI-084/bounded-witness-v1",
+  "qualification": "RSI-084R67",
+  "partition": "DC",
+  "date": "2026-12-15",
+  "controls": 136080,
+  "observations": {
+    "sextuple_histories": 11741248,
+    "newly_applicable": 4408944,
+    "natural_reconvergences": 282968,
+    "invalid_terminals": 4870392,
+    "downstream_operations": 12609840,
+    "divergent_operations": 12421872,
+    "historical_prefix_sextuples": 1443272,
+    "active_class_count": 480,
+    "new_distinct_classes": 0,
+    "candidate_applicability_checks": 167744592
+  },
+  "integrity": {
+    "source_sha256": "065889e5717b6336fd1d0fe90ef52f29cfac247a396e444a9d90c16fcf3b3811",
+    "dependency_sha256": "33f7976a8554d5bf8c27162f2769c8c87638f885408b53e499437d9b5b46f865",
+    "raw_output_sha256": "6ba33b2f864ed51fcead53e59f7acd809fec3715c0f4cd4982a1d1e6d5b74000",
+    "historical_predecessor_expected_sha256": "f611608209277a0b36c7c7d87750bc429dfcdfa369a18251282a8e61c1a18c62",
+    "historical_predecessor_reconstructed_sha256": "f611608209277a0b36c7c7d87750bc429dfcdfa369a18251282a8e61c1a18c62",
+    "local_full_certificate_sha256": "9d643e2283833007a17603f6b378618508b06300cf2b93c5d10f8994a196ce4f",
+    "output_tokens": 783834
+  },
+  "retained_census": {
+    "qualified_partitions": 59,
+    "total_partitions": 72,
+    "cumulative_sextuple_histories": 773603800,
+    "cumulative_candidate_checks": 10536096960,
+    "remaining_checks": 2633065248,
+    "global_class_union": 543
+  },
+  "boundary": "Fresh C++ execution and predecessor parity. Earlier census retained; no independent external custody or Pages readback."
+}
