@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>RSI · Reflected identity</title><style>body{background:#f5f1e7;color:#172525;font:18px system-ui;max-width:800px;margin:3rem auto;padding:1rem}pre{background:#172525;color:#83e4cb;padding:2rem}</style><h1>RSI · Reflected identity</h1><p>Central inversion J(v)=-v. J²=I. Norm is invariant. Only the origin is fixed.</p><pre>
+       { i } SELF
+           *
+          /
+   [[ ---0--- ]] id
+        /
+       *
+    (( sid )) SHADOW
+</pre><p>Local exhaustive census: 9,261 integer triples in [-10,10]³; 27,783 assertions passed across involution, norm preservation and fixed-point equivalence.</p><pre>from itertools import product
+for v in product(range(-10,11),repeat=3):
+    w=tuple(-x for x in v)
+    assert tuple(-x for x in w)==v
+    assert sum(x*x for x in w)==sum(x*x for x in v)
+    assert (v==w)==(v==(0,0,0))</pre><p>Geometric metaphor, not a psychological model. Independent custody and external finality HOLD.</p></html>
