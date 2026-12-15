@@ -1,0 +1,62 @@
+{
+  "schema": "RSI-084/primary-reconciliation-v1",
+  "qualification": "RSI-084R64",
+  "scope": "Primary C: eight retained partitions, reconciliation only",
+  "source_sha256": "065889e5717b6336fd1d0fe90ef52f29cfac247a396e444a9d90c16fcf3b3811",
+  "dependency_sha256": "33f7976a8554d5bf8c27162f2769c8c87638f885408b53e499437d9b5b46f865",
+  "integrity_gates": {
+    "raw_sha256": "8/8",
+    "historical_predecessor_sha256": "8/8",
+    "source_commitments": "8/8",
+    "sextuple_array_reconstruction": "8/8",
+    "prefix_array_reconstruction": "8/8",
+    "active_class_reconstruction": "8/8"
+  },
+  "reflection_pairs": {
+    "CA-CE": {
+      "exact": false,
+      "different_class_indices": 168
+    },
+    "CB-CD": {
+      "exact": true,
+      "different_class_indices": 0
+    },
+    "CR-CS": {
+      "exact": true,
+      "different_class_indices": 0
+    },
+    "CW-CX": {
+      "exact": true,
+      "different_class_indices": 0
+    }
+  },
+  "totals": {
+    "sextuple_histories": 137382344,
+    "newly_applicable": 50020392,
+    "natural_reconvergences": 4208768,
+    "invalid_terminals": 55067944,
+    "downstream_operations": 155452424,
+    "divergent_operations": 152394344,
+    "historical_prefix_sextuples": 18475288,
+    "candidate_applicability_checks": 1880864592
+  },
+  "classes": {
+    "primary_C_unique": 412,
+    "global_retained_unique": 543,
+    "primary_C_absent_global_classes": 131,
+    "new_global_classes": 0
+  },
+  "census": {
+    "qualified_partitions": 56,
+    "total_partitions": 72,
+    "cumulative_sextuple_histories": 746961224,
+    "cumulative_candidate_checks": 10132315440,
+    "new_enumeration_credit": 0
+  },
+  "full_local_certificate_sha256": "ef1422e4a2c97c0009d4aed1e420d44e4597a41d20f7cf98225ac83ee1904e63",
+  "limitations": [
+    "Full 8-certificate class arrays and hash inventory held in local full certificate",
+    "Global cumulative counts are inherited rather than freshly reexecuted",
+    "GitHub Pages and external custody are not verified"
+  ]
+}
