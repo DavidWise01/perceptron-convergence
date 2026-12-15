@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>RSI · Ninth dimension</title><style>body{background:#f5f1e7;color:#172525;font:18px system-ui;max-width:800px;margin:3rem auto;padding:1rem}pre{background:#172525;color:#83e4cb;padding:2rem}</style><h1>RSI · Ninth dimension</h1><p>Full symmetry: 185794560. Isolated triads: 110592. Exchangeable triads: 663552. Actual local execution: 48622 assertions passed, 54 orbit sizes, 48620 canonical representatives, weighted population 322687697779.</p><pre>SELF   +1 +2 +3 | +4 +5 +6 | +7 +8 +9
+                    0
+SHADOW -1 -2 -3 | -4 -5 -6 | -7 -8 -9</pre><pre>from itertools import combinations_with_replacement
+from collections import Counter
+from math import factorial,prod
+c=Counter(); checks=0
+for v in combinations_with_replacement(range(10),9):
+    m=Counter(v)
+    o=factorial(9)*2**(9-m[0])//prod(factorial(k) for k in m.values())
+    assert 185794560%o==0
+    checks+=1
+    c[o]+=1
+assert sum(c.values())==48620
+assert sum(k*n for k,n in c.items())==19**9
+checks+=2
+print(checks,len(c),sum(c.values()),sum(k*n for k,n in c.items()))</pre><p>Observed output: 48622 54 48620 322687697779. Formula-weighted census, not individual state enumeration. Independent custody and external finality HOLD.</p></html>
