@@ -1,0 +1,42 @@
+{
+  "schema": "RSI-084/bounded-witness-v1",
+  "qualification": "RSI-084R77",
+  "partition": "ED",
+  "date": "2026-12-15",
+  "controls": 136080,
+  "observations": {
+    "sextuple_histories": 17575548,
+    "newly_applicable": 6328492,
+    "natural_reconvergences": 597552,
+    "invalid_terminals": 7061280,
+    "downstream_operations": 20504668,
+    "divergent_operations": 20075796,
+    "historical_prefix_sextuples": 2450128,
+    "active_classes": 412,
+    "new_distinct_classes": 0,
+    "candidate_applicability_checks": 246787440
+  },
+  "parity": {
+    "EB_numeric_tokens_equal": true,
+    "numeric_tokens_compared": 783833,
+    "output_tokens": 783834
+  },
+  "integrity": {
+    "source_sha256": "065889e5717b6336fd1d0fe90ef52f29cfac247a396e444a9d90c16fcf3b3811",
+    "dependency_sha256": "33f7976a8554d5bf8c27162f2769c8c87638f885408b53e499437d9b5b46f865",
+    "historical_E_certificate_sha256": "75457ba72a899e65a6241331f01f7a8a462b583d9c4ec4d390f20251acecfec7",
+    "raw_output_sha256": "e96515a592b4aed4dd22e093586cd3bf50ad9fa49f4f5105e66b0ed3eb693f6f",
+    "historical_predecessor_expected_sha256": "2de209879cf8af4d3b995fb9411d3098cea70a984d2662094f91276ef6cbac81",
+    "historical_predecessor_reconstructed_sha256": "2de209879cf8af4d3b995fb9411d3098cea70a984d2662094f91276ef6cbac81",
+    "local_full_certificate_sha256": "8caa218f57e193dbcf1cef7d7a173c64ba55746598eb86374169034064f174ef"
+  },
+  "retained_census": {
+    "qualified_partitions": 68,
+    "total_partitions": 72,
+    "cumulative_sextuple_histories": 898509912,
+    "cumulative_candidate_checks": 12292628352,
+    "remaining_candidate_checks": 876533856,
+    "global_class_union": 543
+  },
+  "boundary": "Fresh original C++17 ED run and exact EB numeric parity. Cumulative counts inherit prior certificates. Live GitHub Pages and independent custody are unverified."
+}
