@@ -1,0 +1,37 @@
+{
+  "schema": "RSI-084/bounded-witness-v1",
+  "qualification": "RSI-084R71",
+  "partition": "DW",
+  "date": "2026-12-15",
+  "controls": 136080,
+  "observations": {
+    "sextuple_histories": 15109896,
+    "newly_applicable": 5722512,
+    "natural_reconvergences": 362000,
+    "invalid_terminals": 6034960,
+    "downstream_operations": 16136200,
+    "divergent_operations": 15928032,
+    "historical_prefix_sextuples": 1900664,
+    "active_class_count": 509,
+    "new_distinct_classes": 0,
+    "candidate_applicability_checks": 206317440
+  },
+  "integrity": {
+    "source_sha256": "065889e5717b6336fd1d0fe90ef52f29cfac247a396e444a9d90c16fcf3b3811",
+    "dependency_sha256": "33f7976a8554d5bf8c27162f2769c8c87638f885408b53e499437d9b5b46f865",
+    "raw_output_sha256": "6dbc0729e6c336443b62c43a4e856e245c72d2b7d19d7e6be99f41341297843c",
+    "historical_predecessor_expected_sha256": "a923eced612bb643b4efebf9769f3c1b857f4875a0a8220e0262e3348340628e",
+    "historical_predecessor_reconstructed_sha256": "a923eced612bb643b4efebf9769f3c1b857f4875a0a8220e0262e3348340628e",
+    "local_full_certificate_sha256": "a1a54146d5574685ee5eb74fd80aa5a9b5ea2948c5e19b49dd23dfad3b72d0aa",
+    "output_tokens": 783834
+  },
+  "retained_census": {
+    "qualified_partitions": 63,
+    "total_partitions": 72,
+    "cumulative_sextuple_histories": 812020224,
+    "cumulative_candidate_checks": 11081980176,
+    "remaining_candidate_checks": 2087182032,
+    "global_class_union": 543
+  },
+  "boundary": "Fresh unchanged C++17 DW execution and historical SHA-256 reconstruction passed. Aggregate figures inherit prior certificates. GitHub Pages and independent custody remain unverified."
+}
