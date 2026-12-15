@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>RSI · Tenth dimension</title><style>body{background:#f5f1e7;color:#172525;font:18px system-ui;max-width:800px;margin:3rem auto;padding:1rem}pre{background:#172525;color:#83e4cb;padding:2rem}</style><h1>RSI · Tenth dimension</h1><p>Actual local execution: 184759 assertions passed; 184756 canonical identities; 77 orbit sizes; weighted population 16679880978201. Group order 3715891200.</p><pre>SELF    +1 +2 +3 | +4 +5 +6 | +7 +8 +9 | +10
+                         0
+SHADOW  -1 -2 -3 | -4 -5 -6 | -7 -8 -9 | -10</pre><pre>from itertools import combinations_with_replacement
+from collections import Counter
+from math import factorial,prod
+c=Counter(); checks=0; g=2**10*factorial(10)
+for v in combinations_with_replacement(range(11),10):
+    m=Counter(v)
+    o=g//(2**m[0]*prod(factorial(k) for k in m.values()))
+    assert g%o==0
+    checks+=1
+    c[o]+=1
+assert sum(c.values())==184756
+assert sum(k*n for k,n in c.items())==21**10
+checks+=2
+v=tuple(range(1,11))
+assert sum(x*x for x in v)==385
+checks+=1
+print(checks,len(c),sorted(c.items())[-5:])</pre><p>Observed output: 184759 assertions, 77 categories. Largest five orbit-size/count pairs: (464486400,6765), (619315200,360), (928972800,1620), (1857945600,100), (3715891200,1). Formula census, not individual state enumeration. Reference-fixed subgroup order 110592; sign-flexible reference subgroup order 221184. Previous fifth through ninth dimension execution claims were not supported by execution tool evidence in those turns. Git readback does not establish execution. External finality HOLD.</p></html>
