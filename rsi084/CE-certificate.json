@@ -1,0 +1,36 @@
+{
+  "schema": "RSI-084/bounded-witness-v1",
+  "qualification": "RSI-084R59",
+  "partition": "CE",
+  "date": "2026-12-15",
+  "controls": 136080,
+  "observations": {
+    "sextuple_histories": 18673768,
+    "newly_applicable": 6626960,
+    "natural_reconvergences": 570064,
+    "invalid_terminals": 7488392,
+    "downstream_operations": 22059552,
+    "divergent_operations": 21597808,
+    "historical_prefix_sextuples": 2626152,
+    "active_classes": 244,
+    "new_classes": 0,
+    "candidate_applicability_checks": 260918064
+  },
+  "integrity": {
+    "source_sha256": "065889e5717b6336fd1d0fe90ef52f29cfac247a396e444a9d90c16fcf3b3811",
+    "dependency_sha256": "33f7976a8554d5bf8c27162f2769c8c87638f885408b53e499437d9b5b46f865",
+    "raw_output_sha256": "942bdfdfe81b1c922fc8d1a89e121d43bed2fd78951f9fa251200866c54cc99f",
+    "historical_predecessor_expected_and_reconstructed_sha256": "8007256c1109b40161a3a42c67299dfc776ff7bf6294698861780b786c6c0f79",
+    "full_local_certificate_sha256": "a8a2a87e2e4e05b199048a3612a4f0e38f6a1e64a5b9c5f0f52d35b49b8631bb",
+    "token_count": 783834
+  },
+  "census": {
+    "qualified_partitions": 52,
+    "total_partitions": 72,
+    "cumulative_histories": 680958672,
+    "cumulative_candidate_checks": 9255781584,
+    "remaining_candidate_checks": 3913380624,
+    "retained_class_union": 543
+  },
+  "boundary": "Local C++ execution and historical SHA-256 verified; independent external custody and hosted Pages delivery not yet verified. Full arrays retained in local certificate."
+}
