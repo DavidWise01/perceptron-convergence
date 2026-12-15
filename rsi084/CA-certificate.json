@@ -1,0 +1,43 @@
+{
+  "schema": "RSI-084/bounded-witness-v1",
+  "qualification": "RSI-084R56",
+  "partition": "CA",
+  "date": "2026-12-15",
+  "source_sha256": "065889e5717b6336fd1d0fe90ef52f29cfac247a396e444a9d90c16fcf3b3811",
+  "dependency_sha256": "33f7976a8554d5bf8c27162f2769c8c87638f885408b53e499437d9b5b46f865",
+  "controls": 136080,
+  "observations": {
+    "sextuple_histories": 17554928,
+    "newly_applicable": 6221768,
+    "natural_reconvergences": 664576,
+    "invalid_terminals": 7353032,
+    "downstream_operations": 20940704,
+    "divergent_operations": 20459904,
+    "historical_prefix_sextuples": 2487440,
+    "active_class_count": 412,
+    "new_class_indices": [],
+    "candidate_applicability_checks": 249837792
+  },
+  "integrity": {
+    "original_raw_output_sha256": "45beb5373a65e39285d52eb3ac2b287c85b15a63b5f8f70f8f917f4fc31a7cff",
+    "historical_predecessor_expected_sha256": "1ac496ae09bfa09463f7375f2462b19f02acc7af074349e4a22cef929e8e5a0c",
+    "historical_predecessor_reconstructed_sha256": "1ac496ae09bfa09463f7375f2462b19f02acc7af074349e4a22cef929e8e5a0c",
+    "historical_parity": "PASS",
+    "full_local_certificate_sha256": "63eb97689940aea7931504e81ddfe82204a26c95a3faddf42530c15f5a652fb6"
+  },
+  "census": {
+    "qualified_partitions": 49,
+    "of": 72,
+    "prior_histories": 609578880,
+    "prior_checks": 8251450848,
+    "cumulative_histories": 627133808,
+    "cumulative_checks": 8501288640,
+    "remaining_checks": 4667873568,
+    "retained_union_classes": 543
+  },
+  "limitations": [
+    "Full classification matrices and original execution output are in the local full certificate, not this compact publication",
+    "The cumulative census uses retained earlier certificates and is not a fresh rerun",
+    "Independent custody, physical cold recovery and live GitHub Pages deployment unverified"
+  ]
+}
