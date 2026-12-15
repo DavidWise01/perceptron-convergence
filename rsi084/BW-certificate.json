@@ -1,0 +1,41 @@
+{
+  "schema": "RSI-084/bounded-witness-v1",
+  "partition": "BW",
+  "qualification": "RSI-084R53",
+  "observed_at": "2026-12-15",
+  "observations": {
+    "controls": 136080,
+    "sextuple_histories": 15109896,
+    "newly_applicable": 5722512,
+    "natural_reconvergences": 362000,
+    "invalid_terminals": 6034960,
+    "downstream_operations": 16136200,
+    "divergent_operations": 15928032,
+    "predecessor_prefix_sextuples": 1900664,
+    "active_classes": 509,
+    "new_class_indices": [],
+    "retained_union_classes": 543,
+    "candidate_applicability_checks": 206317440
+  },
+  "integrity": {
+    "source_sha256": "065889e5717b6336fd1d0fe90ef52f29cfac247a396e444a9d90c16fcf3b3811",
+    "dependency_sha256": "33f7976a8554d5bf8c27162f2769c8c87638f885408b53e499437d9b5b46f865",
+    "raw_output_sha256": "dae433cc8ec148b048505f51df3dfdaa029b40d5b1c494f0085a9b4d0f330a75",
+    "historical_predecessor_sha256": "4d143422325729c249c9fcba7a2be3393dd2d45008c53165843015ce525181e2",
+    "local_full_certificate_sha256": "c563ad44ed0f0ee5b8d908ccdbb430e4b0e88de0cfb00d173e306e96e5df86e2",
+    "exact_predecessor_parity": true
+  },
+  "retained_census": {
+    "qualified_partitions": 47,
+    "total_partitions": 72,
+    "cumulative_sextuple_histories": 594468984,
+    "cumulative_candidate_checks": 8045133408,
+    "cumulative_recounted_this_turn": false
+  },
+  "limitations": [
+    "Original full raw execution and full certificate retained locally; not included in this compact public JSON",
+    "No independent custody or physical cold recovery",
+    "No external validation of live Pages deployment",
+    "No claim of autonomous self-modification or general mathematical completeness"
+  ]
+}
