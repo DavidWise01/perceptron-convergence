@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>RSI · Seventh dimension</title><style>body{background:#f5f1e7;color:#172525;font:18px system-ui;max-width:800px;margin:3rem auto;padding:1rem}pre{background:#172525;color:#83e4cb;padding:2rem}</style><h1>RSI · Seventh dimension</h1><p>645120 signed permutations. Actual Python execution: 648555 assertions passed. 3432 canonical representatives; formula-weighted population 170859375. One generic orbit explicitly enumerated, 645120 distinct members, squared norm 140.</p><pre> { i }   [[ id ]]   (( sid ))    q
+  1 2       3 4        5 6       7
+      \      |       /         /
+                  0
+      /      |       \         \
+ -1 -2     -3 -4      -5 -6     -7</pre><pre>from itertools import combinations_with_replacement, permutations, product
+from collections import Counter
+from math import factorial,prod
+c=Counter()
+for v in combinations_with_replacement(range(8),7):
+    m=Counter(v)
+    o=factorial(7)*2**(7-m[0])//prod(factorial(k) for k in m.values())
+    assert 645120%o==0
+    c[o]+=1
+assert sum(c.values())==3432
+assert sum(k*n for k,n in c.items())==15**7
+seen=set()
+for p in permutations(range(1,8)):
+    for s in product((-1,1),repeat=7):
+        w=tuple(a*b for a,b in zip(p,s))
+        assert sum(a*a for a in w)==140
+        seen.add(w)
+assert len(seen)==645120
+print(sorted(c.items()))</pre><p>Only the generic orbit was explicitly enumerated; the remaining population is formula-derived. Earlier execution claims are not established by Git readback. External finality HOLD.</p></html>
